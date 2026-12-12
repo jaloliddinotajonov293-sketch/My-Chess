@@ -1,0 +1,25 @@
+{
+ "name": "Yorugʻlik va Zulmat — Shaxmat",
+ "short_name": "Shaxmat",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "any",
+ "background_color": "#0b0510",
+ "theme_color": "#0b0510",
+ "description": "Animatsiyali shaxmat: Yorugʻlik va Zulmat. Kompyuterga qarshi yoki doʻst bilan onlayn.",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any maskable"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
+}
